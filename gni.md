@@ -16,10 +16,6 @@ get_ptag(uint8_t *out_ptag)
         return OPAL_ERR_VALUE_OUT_OF_BOUNDS;
     }
 
-GetNumLocalDevices
-GetLocalDeviceIds
-
-http://docs.cray.com/PDF/XC_Series_GNI_and_DMAPP_API_User_Guide_CLE60UP01.pdf
     *out_ptag = tmp_ptag;
     return OPAL_SUCCESS;
 }
@@ -95,3 +91,9 @@ int _gnix_job_fma_limit(uint32_t dev_id, uint8_t ptag, uint32_t *limit)
 }
 
 https://github.com/ofi-cray/libfabric-cray/blob/master/prov/gni/src/gnix_util.c#L633
+
+
+GetNumLocalDevices
+GetLocalDeviceIds
+
+http://docs.cray.com/PDF/XC_Series_GNI_and_DMAPP_API_User_Guide_CLE60UP01.pdf
