@@ -15,6 +15,11 @@ get_ptag(uint8_t *out_ptag)
         /* TODO add err msg - better rc? */
         return OPAL_ERR_VALUE_OUT_OF_BOUNDS;
     }
+
+GetNumLocalDevices
+GetLocalDeviceIds
+
+http://docs.cray.com/PDF/XC_Series_GNI_and_DMAPP_API_User_Guide_CLE60UP01.pdf
     *out_ptag = tmp_ptag;
     return OPAL_SUCCESS;
 }
