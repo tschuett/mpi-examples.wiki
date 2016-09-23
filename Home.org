@@ -15,3 +15,6 @@ module load cray-memkind
 module sw craype-sandybridge craype-mic-knl
 
 make
+
+
+https://github.com/Sandia-OpenSHMEM/SOS/pull/150
